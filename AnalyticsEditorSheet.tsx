@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ChannelAnalytics, TrendDirection } from '../types/studio';
-import { CURRENCY_OPTIONS, PERIOD_OPTIONS } from '../data/defaultStudio';
+import { CURRENCY_OPTIONS, PERIOD_OPTIONS } from './defaultStudio';
 import { EditorSheet } from './EditorSheet';
 
 interface AnalyticsEditorSheetProps {
