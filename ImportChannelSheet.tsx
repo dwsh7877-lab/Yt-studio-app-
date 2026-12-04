@@ -3,7 +3,7 @@ import { Link2, Loader2, CheckCircle2, AlertCircle, PlaySquare } from 'lucide-re
 import { EditorSheet } from './EditorSheet';
 import { ChannelAvatar, VideoThumbnail } from './StudioIcons';
 import { VideoItem } from '../types/studio';
-import { THUMBNAIL_PALETTES } from '../data/defaultStudio';
+import { THUMBNAIL_PALETTES } from "./defaultStudio"
 
 export interface ImportedYouTubeResult {
   channel: {
