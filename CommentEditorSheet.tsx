@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Trash2 } from 'lucide-react';
 import { CommentItem } from '../types/studio';
-import { AVATAR_COLOR_PRESETS } from '../data/defaultStudio';
+import { AVATAR_COLOR_PRESETS } from "./defaultStudio"
 import { EditorSheet } from './EditorSheet';
 
 interface CommentEditorSheetProps {
