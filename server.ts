@@ -149,7 +149,7 @@ function proxyImageUrl(rawUrl: string): string {
     const parsed = new URL(normalized);
     if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return '';
     if (!ALLOWED_IMAGE_HOSTS.has(parsed.hostname.toLowerCase())) return '';
-    return `/api/youtube/image?url=${encodeURIComponent(`https://${parsed.hostname}${parsed.pathname}${parsed.search}`)}`;
+    return `https://yt-studio-backend.onrender.com/api/youtube/image?url=${encodeURIComponent(`https://${parsed.hostname}${parsed.pathname}${parsed.search}`)}`;
   } catch {
     return '';
   }
