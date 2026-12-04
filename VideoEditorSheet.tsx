@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Upload, Trash2 } from 'lucide-react';
-import { TrendDirection, VideoFormat, VideoItem, VideoVisibility } from '../types/studio';
-import { THUMBNAIL_PALETTES, readImageAsDataUrl } from '../data/defaultStudio';
+import { TrendDirection, VideoFormat, VideoItem, VideoVisibility } from './studio';
+
+import { THUMBNAIL_PALETTES, readImageAsDataUrl } from './defaultStudio';
 import { VideoThumbnail } from './StudioIcons';
 import { EditorSheet } from './EditorSheet';
 
