@@ -1,40 +1,49 @@
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
 
 import { useState, useEffect, useCallback } from 'react';
-import { CommentItem, StudioState, StudioTab, VideoItem } from './types/studio';
+
+import { CommentItem, StudioState, StudioTab, VideoItem } from './studio';
+
 import {
   STARTER_STUDIO_STATE,
   VIRAL_PRESET_STATE,
   loadStudioState,
   saveStudioState,
-} from './data/defaultStudio';
+} from './defaultStudio';
+
 import {
   DesktopSidebar,
   MobileBottomNav,
   MobileTopBar,
-} from './components/StudioHeaderAndNav';
+} from './StudioHeaderAndNav';
+
 import {
   AnalyticsView,
   CommunityView,
   ContentView,
   DashboardView,
   EarnView,
-} from './components/TabViews';
-import { StudioControlHub } from './components/StudioControlHub';
-import { ChannelEditorSheet } from './components/ChannelEditorSheet';
-import { AnalyticsEditorSheet } from './components/AnalyticsEditorSheet';
-import { VideoEditorSheet } from './components/VideoEditorSheet';
-import { CommentEditorSheet } from './components/CommentEditorSheet';
-import { EarnEditorSheet } from './components/EarnEditorSheet';
+} from './TabViews';
+
+import { StudioControlHub } from './StudioControlHub';
+import { ChannelEditorSheet } from './ChannelEditorSheet';
+import { AnalyticsEditorSheet } from './AnalyticsEditorSheet';
+import { VideoEditorSheet } from './VideoEditorSheet';
+import { CommentEditorSheet } from './CommentEditorSheet';
+import { EarnEditorSheet } from './EarnEditorSheet';
+
 import {
   ImportChannelSheet,
   ImportedYouTubeResult,
   mapImportedVideosToStudio,
-} from './components/ImportChannelSheet';
-import { VideoDetailView } from './components/VideoDetailView';
+} from './ImportChannelSheet';
+
+import { VideoDetailView } from './VideoDetailView';
+
 
 export default function App() {
   const [studio, setStudio] = useState<StudioState>(() => loadStudioState());
