@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Upload, Trash2, RotateCcw } from 'lucide-react';
 import { ChannelProfile } from '../types/studio';
-import { AVATAR_COLOR_PRESETS, readImageAsDataUrl } from '../data/defaultStudio';
+import { AVATAR_COLOR_PRESETS, readImageAsDataUrl } from "./defaultStudio"
 import { ChannelAvatar } from './StudioIcons';
 import { EditorSheet } from './EditorSheet';
 
