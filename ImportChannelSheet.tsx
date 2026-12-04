@@ -113,7 +113,7 @@ export const ImportChannelSheet: React.FC<ImportChannelSheetProps> = ({
     setPreview(null);
 
     try {
-      const res = await fetch('/api/youtube/import', {
+      const res = await fetch('https://yt-studio-backend.onrender.com/api/youtube/import', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ url: cleaned }),
